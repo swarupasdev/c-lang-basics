@@ -33,5 +33,24 @@ All related to c
                        |-enum
 
 - int: it is used to define variables which can store integer values
-    ex: ```int x;```                
-- float:      
+    ex: ```int x; x = 7```                
+- float: used to define variables which can store decimal value
+    ex: ```float y : y = 5.0```
+
+### first programming
+
+- 
+```
+#include <stdio.h> --------> standard I/O header file
+   |_______file inclusion
+
+    void main(){
+    int x,y,z;
+    printf("Enter 1st number:\n");
+    scanf("%d",&x);
+    printf("Enter 2nd number:\n");
+    scanf("%d",&y);
+    z=x+y;
+    printf("%d",z);
+}
+```
