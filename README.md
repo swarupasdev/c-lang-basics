@@ -42,8 +42,8 @@ All related to c
 - 
 ```
 #include <stdio.h> --------> standard I/O header file
-   |_______file inclusion
-
+   |-------->file inclusion --|--> pre processor directive
+                              |--> 
     void main(){
     int x,y,z;
     printf("Enter 1st number:\n");
